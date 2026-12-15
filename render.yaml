@@ -28,11 +28,10 @@ services:
       - key: COMPETITOR_SEARCH_TIMEOUT_SECONDS
         value: "20.0"
 
-  # ── Frontend: React + Vite Static Site ──────────────────────────────────────
+  # ── Frontend: React + Vite Static Site (always free on Render; no plan field) ─
   - type: web
     name: demandwise-web
     runtime: static
-    plan: free
     branch: main
     rootDir: frontend
     buildCommand: npm install && npm run build
