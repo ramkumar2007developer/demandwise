@@ -14,6 +14,8 @@ A commercial-grade, research-quality AI platform for urban business feasibility,
 
 **Interactive Web Application**: [http://localhost:5173](http://localhost:5173) &bull; **API Documentation**: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
+DEMO : https://demandwise-web.onrender.com/
+
 ---
 
 ## ✨ Key Features
